@@ -1,0 +1,15 @@
+D:\alg_str_data\lab6.1\bin\Debug\net10.0\lab6.1.exe
+D:\alg_str_data\lab6.1\bin\Debug\net10.0\lab6.1.deps.json
+D:\alg_str_data\lab6.1\bin\Debug\net10.0\lab6.1.runtimeconfig.json
+D:\alg_str_data\lab6.1\bin\Debug\net10.0\lab6.1.dll
+D:\alg_str_data\lab6.1\bin\Debug\net10.0\lab6.1.pdb
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\lab6.1.GeneratedMSBuildEditorConfig.editorconfig
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\lab6.1.AssemblyInfoInputs.cache
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\lab6.1.AssemblyInfo.cs
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\lab6.1.csproj.CoreCompileInputs.cache
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\lab6.1.dll
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\refint\lab6.1.dll
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\lab6.1.pdb
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\lab6.1.genruntimeconfig.cache
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\ref\lab6.1.dll
+D:\alg_str_data\lab6.1\obj\Debug\net10.0\lab6.1.csproj.Up2Date
